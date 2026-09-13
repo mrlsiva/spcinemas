@@ -525,7 +525,7 @@ function tt_title($str) {
 						-->
 						<!-- -extra -->
 						<div id="what-we-do" class="tt-section padding-bottom-xlg-60">
-							<div class="tt-section-inner tt-wrap ">
+							<div class="tt-section-inner">
 
 								<div class="tt-heading tt-heading-lg tt-heading-center margin-bottom-60 ">
 									<h2 class="tt-heading-title">WHAT WE DO</h2>
