@@ -1592,7 +1592,9 @@
 	$container.imagesLoaded(function() {
 		$container.isotope({
 			itemSelector: ".isotope-item",
-			layoutMode: "packery",
+			// Grids can opt into a row-aligned layout with data-layout-mode="fitRows";
+			// "packery" (default) is needed for the creative mixed layouts.
+			layoutMode: $container.data("layout-mode") || "packery",
 			transitionDuration: "0.7s",
 			percentPosition: true
 		});

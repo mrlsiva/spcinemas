@@ -641,7 +641,7 @@ function tt_title($str) {
 
 										<!-- Begin tt-Grid items wrap 
 										============================== -->
-										<div class="tt-grid-items-wrap isotope-items-wrap">
+										<div class="tt-grid-items-wrap isotope-items-wrap" data-layout-mode="fitRows">
 
 											<!-- Projects are managed from admin/index.php (Projects tab) -->
 											<?php foreach ($projects as $project): ?>
