@@ -27,12 +27,47 @@ function tt_title($str) {
 	<head>
 
 		<!-- Title -->
-		<title>SP CINEMAS</title>
-
-		<!-- Meta -->
 		<meta charset="utf-8">
-		<meta name="description" content="Download Nui - Creative Portfolio Showcase HTML Website Template that comes with rich features and well-commented code. Made by Themetorium.">
-		<meta name="author" content="themetorium.net">
+		<title>SP Cinemas | Film Production, Distribution &amp; Marketing Company</title>
+
+		<!-- SEO Meta -->
+		<meta name="description" content="SP Cinemas is a film production, distribution and marketing company that helps small and medium budget films with strong content reach a wider audience in theatres, OTT and every other platform.">
+		<meta name="keywords" content="SP Cinemas, Prodco, film production company, film distribution, movie marketing, Tamil cinema, Tamil film distribution, OTT distribution, Chennai production house">
+		<meta name="author" content="SP Cinemas">
+		<meta name="robots" content="index, follow">
+		<link rel="canonical" href="https://www.spcinemas.in/">
+
+		<!-- Open Graph (WhatsApp, Facebook, LinkedIn share preview) -->
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="SP Cinemas">
+		<meta property="og:title" content="SP Cinemas | Film Production, Distribution &amp; Marketing">
+		<meta property="og:description" content="Production, distribution and marketing for films with strong content. We take small and medium budget films to a wider audience across theatres and OTT.">
+		<meta property="og:url" content="https://www.spcinemas.in/">
+		<meta property="og:image" content="https://www.spcinemas.in/assets/img/share.jpg">
+		<meta property="og:image:secure_url" content="https://www.spcinemas.in/assets/img/share.jpg">
+		<meta property="og:image:type" content="image/jpeg">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+		<meta property="og:image:alt" content="SP Cinemas and Prodco Pvt Ltd logos">
+		<meta property="og:locale" content="en_IN">
+
+		<!-- Twitter / X card -->
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="SP Cinemas | Film Production, Distribution &amp; Marketing">
+		<meta name="twitter:description" content="Production, distribution and marketing for films with strong content, across theatres and OTT.">
+		<meta name="twitter:image" content="https://www.spcinemas.in/assets/img/share.jpg">
+
+		<!-- Structured data -->
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Organization",
+			"name": "SP Cinemas",
+			"url": "https://www.spcinemas.in/",
+			"logo": "https://www.spcinemas.in/assets/img/logo.png",
+			"description": "Film production, distribution and marketing company."
+		}
+		</script>
 
 		<!-- Mobile Meta -->
 		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
